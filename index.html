@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrainingCore - Inicio</title>
+
+    <!-- Fuente de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a  href="inicio" class="logo">
+                <i class="fa-duotone fa-thin fa-person-running" aria-hidden="true"></i>Training Core
+                </a>
+                <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#entrenamientos">Entrenamientos</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- paso 4: el hero-->
+         <section class="hero">
+                <h1>Bienvenido a TrainingCore</h1>
+                <p>Tu partner para entrenar de forma práctica y personalizada</p>
+                <a href="./entrenamientos.html" class="btn btn-primary">Ver Entrenamientos</a>
+         </section>
+    </main>
+
+ <section id="entrenamientos">
+            <h2 class="page-title">Entrenamientos</h2>
+            <div class="cards">
+                <article class="card">
+                    <img src="./assets/img/card1.jpg">
+                    <h3>Fuerza</h3>
+                    <p>Ganar fuerza y músculo</p>
+                    <a href="#contacto" class="btn btn-primary">Consultar</a>
+                </article>
+                <article class="card">
+                    <img src="./assets/img/foto7.jpg" alt="Entrenamiento de resistencia">
+                    <h3>Resistencia</h3>
+                    <p>Aumentar resistencia aeróbica.</p>
+                    <a href="#contacto" class="btn btn-primary">Consultar</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="galeria">
+            <h2 class="page-title">Galería</h2>
+            <div class="gallery">
+            <img src="./assets/img/foto1.jpg" alt="Entrenamiento 1">
+            <img src="./assets/img/foto2.jpg" alt="Entrenamiento 2">
+            <img src="./assets/img/foto3.jpg" alt="Entrenamiento 3">
+            <img src="./assets/img/foto4.jpg" alt="Entrenamiento 4">
+            <img src="./assets/img/foto5.jpg" alt="Entrenamiento 5">
+            <img src="./assets/img/foto6.jpg" alt="Entrenamiento 6">
+            <img src="./assets/img/foto8.jpg" alt="Entrenamiento 8">
+            <img src="./assets/img/foto7.jpg" alt="Entrenamiento de resistencia">
+        </div>
+        </section>
+
+        <section id="contacto">
+            <h2 class="page-title">Contacto</h2>
+            <form class="form" action="#" method="get">
+    <label for="nombre">Nombre</label>
+    <input type="text" id="nombre" name="nombre" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="telefono">Teléfono</label>
+    <input type="tel" id="telefono" name="telefono" inputmode="numeric" pattern="[0-9]+" required>
+
+    <label for="motivo">Motivo de contacto</label>
+    <select id="motivo" name="motivo">
+        <option value="fuerza">Fuerza</option>
+        <option value="running">Running</option>
+        <option value="otro">Otro</option>
+    </select>
+
+    <fieldset>
+        <legend>Modalidad</legend>
+        <label><input type="radio" name="modalidad" value="presencial" checked> Presencial</label>
+        <label><input type="radio" name="modalidad" value="online"> Online</label>
+    </fieldset>
+
+    <label for="comentarios">Comentarios</label>
+    <textarea id="comentarios" name="comentarios" rows="4" required></textarea>
+
+    <button type="submit" class="btn btn-primary">Enviar</button>
+    <button type="reset" class="btn btn-secondary">Limpiar</button>
+</form>
+        </section>
+    </main>
+
+    <footer>
+    <div class="footer-social">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1"/></svg>
+            Instagram
+        </a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+        <a href="#contacto">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            Escribinos
+        </a>
+    </div>
+    <p>© 2026 TrainingCore. Todos los derechos reservados.</p>
+</footer>
+</body>
+</html>
+

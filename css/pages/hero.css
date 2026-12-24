@@ -1,0 +1,17 @@
+
+
+/* ===== Hero: imagen de fondo con capa azul ===== */
+.hero {
+    text-align: center;
+    padding: 8rem 1rem;
+    min-height: 80vh;
+    background-color: #012a4a;
+    background-image: linear-gradient(rgba(1,42,74,.6), rgba(1,42,74,.6)),
+                      url("../../assets/img/hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 { font-size: 3rem; color: #fff; margin-bottom: 1rem; }
+.hero p { font-size: 1.2rem; color: #fff; margin-bottom: 2rem; }
+.hero .btn { background-color: #89C2D9; color: #012a4a; }

@@ -1,0 +1,202 @@
+
+
+:root {
+  --color-primary: #014f86;
+  --color-dark: #012a4a;
+  --color-accent: #89C2D9;
+  --color-bg: #f5f5f5;
+  --color-text: #468faf;
+  --color-white: #a9d6e5;
+ 
+ 
+  --font-heading: 'Be Vietnam Pro', sans-serif;
+  --font-body: 'Be Vietnam Pro', sans-serif;
+
+  --max-width: 1100px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;  
+  
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column; 
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+}
+
+img {
+    max-width: 100%; /*ninguna imagen puede romper el layout ni provocar scroll horizontal */
+    display: block; /*elimina el espacio debajo de la imagen */
+}
+
+a {
+   text-decoration: none;
+   color:inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* Header y nav */
+header {
+    background-color: var(--color-dark);
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--color-white);
+}
+
+.logo i {
+    color: var(--color-accent);
+    margin-right: 0.4rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: var(--color-white);
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--color-accent);
+}
+
+/* Botones reutilizables en todo el sitio */
+.btn {
+    display: inline-block;
+    padding: 0.8rem 1.8rem;
+    border: none;
+    border-radius: 30px;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-dark);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--color-primary);
+    border: 2px solid var(--color-primary);
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.page-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin: 2.5rem 0;
+    color: var(--color-primary)
+}
+
+/* Footer */
+footer {
+    background-color: var(--color-dark);
+    color: var(--color-white);
+    text-align: center;
+    padding: 2.5rem 1rem;
+    margin-top: auto; /* Empuja el footer hacia abajo */
+}
+
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.footer-nav a:hover {
+    color: var(--color-accent);
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 1.2rem;
+    margin-top: 1rem;
+    font-size: 1.2rem;
+}
+
+.footer-social a:hover {
+    color: var(--color-accent);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .nav-links a {
+        justify-content: center;
+        padding: 0.5rem 0;
+    }
+    
+    section { scroll-margin-top: 90px; }
+    
+}

@@ -1,0 +1,2 @@
+.gallery { display: flex; flex-wrap: wrap; gap: 1rem; padding: 0 1rem; }
+.gallery img { flex: 1 1 250px; min-width: 0; height: 220px; object-fit: cover; }
